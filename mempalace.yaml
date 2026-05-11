@@ -1,0 +1,36 @@
+wing: claude_experiments
+rooms:
+- name: ai_interview_coach
+  description: Files from ai_interview_coach/
+- name: arystan_health
+  description: Files from arystan_health/
+- name: dbo_faktura_kb
+  description: Files from DBO_Faktura_KB/
+- name: digital_ruble
+  description: Files from Digital_ruble/
+- name: essentials
+  description: Files from ESSENTIALS/
+- name: freshrss
+  description: Files from FreshRSS/
+- name: irrelevant
+  description: Files from irrelevant/
+- name: korzina_weekly
+  description: Files from korzina_weekly/
+- name: kovcheg
+  description: Files from kovcheg/
+- name: kseniabutaigirlfriend
+  description: Files from KseniaButAIGirlfriend/
+- name: olga_reich
+  description: Files from Olga_reich/
+- name: pongayer
+  description: Files from pongayer/
+- name: resume_offer
+  description: Files from resume_offer/
+- name: documentation
+  description: Files from docs/
+- name: scripts
+  description: Files from scripts/
+- name: testing
+  description: Files from tests/
+- name: general
+  description: Files that don't fit other rooms

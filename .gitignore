@@ -1,0 +1,24 @@
+.yougile_chat_cache.json
+.yougile_ai_tags.json
+.compile_cache.json
+.health_state.json
+.env
+__pycache__/
+daily_update.log
+.test-fixtures/
+
+# Personal chat exports (Telegram)
+cft/
+psy/
+
+# Claude Code local settings
+.claude/settings.local.json
+.claude/worktrees/
+
+# Temp files
+_tmp_*.py
+bug.jpg
+
+# Runtime artifacts
+briefing-snapshots/
+*.log

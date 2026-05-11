@@ -1,0 +1,31 @@
+{
+  "sticker_id": "7e21e71b-f759-4d70-9cd4-de6da4c0bc45",
+  "sticker_name": "AI (2)",
+  "states": {
+    "2e99213a11ba": "remind",
+    "38704f40b9b6": "reply",
+    "2d6e22748c80": "close",
+    "9d4f982dbd87": "archive",
+    "a06206f1e3d1": "execute"
+  },
+  "subtag_emoji": {
+    "remind": "🔔",
+    "reply": "💬",
+    "close": "✅",
+    "archive": "📦",
+    "execute": "🚀"
+  },
+  "subtag_action": {
+    "remind": "post",
+    "reply": "post",
+    "close": "close",
+    "archive": "archive",
+    "execute": "execute"
+  },
+  "comment": "AITAG-02 + AITAG-04 (v2.2): 5-state sticker → subtag enum mapping. Архивируй+Выполни added 2026-05-08 в UI.",
+  "ignore_project_slugs": ["пмство-в-кс"],
+  "board_template_kind": {
+    "zhiz": "develop-idea"
+  },
+  "default_template_kind": "reply"
+}
